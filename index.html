@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kohat University of Science and Technology (KUST) - Official Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="contact-info">
+                <span><i class="fas fa-phone"></i> +92-922-52914</span>
+                <span><i class="fas fa-envelope"></i> info@kust.edu.pk</span>
+            </div>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo-container">
+                <img src="https://kust.edu.pk/kust/images/kustlogo.png" alt="KUST Logo" class="logo">
+                <div class="logo-text">
+                    <h1>Kohat University of Science and Technology</h1>
+                    <p>Established 2001 | HEC Recognized | ISO 9001:2015 Certified</p>
+                </div>
+            </div>
+            <div class="header-buttons">
+                <a href="#" class="btn btn-primary">Apply Now</a>
+                <a href="#" class="btn btn-secondary">Verify Certificate</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <button class="menu-toggle" id="menuToggle">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links">
+                <li class="active"><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li class="dropdown">
+                    <a href="courses.html">Courses <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#">Undergraduate</a></li>
+                        <li><a href="#">Postgraduate</a></li>
+                        <li><a href="#">Doctoral</a></li>
+                        <li><a href="#">Distance Learning</a></li>
+                    </ul>
+                </li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="payment.html">Payment</a></li>
+                <li><a href="verification.html">Certificate Verification</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="search-box">
+                <input type="text" placeholder="Search...">
+                <button><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Announcements Ticker -->
+    <div class="ticker-wrapper">
+        <div class="container">
+            <div class="ticker-label">Announcements:</div>
+            <div class="ticker">
+                <div class="ticker-content">
+                    <span>Fall 2023 Admissions Now Open - Last Date to Apply: August 15, 2023</span>
+                    <span>Convocation 2023 scheduled for November 20th - Registration starts from October 1st</span>
+                    <span>HEC-KUST Joint Scholarship Program for deserving students - Apply before September 30th</span>
+                    <span>New Department of Artificial Intelligence and Data Science launched - Admissions open</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-slider" id="heroSlider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="KUST Campus">
+                <div class="slide-content">
+                    <h2>Welcome to Kohat University of Science and Technology</h2>
+                    <p>Empowering minds, transforming futures through excellence in education</p>
+                    <a href="#" class="btn btn-primary">Explore Programs</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="KUST Graduation">
+                <div class="slide-content">
+                    <h2>Celebrating Academic Excellence</h2>
+                    <p>Join our community of scholars and innovators</p>
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1517486808906-6ca8b3f8e1c1?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1471&q=80" alt="KUST Students">
+                <div class="slide-content">
+                    <h2>Research and Innovation</h2>
+                    <p>Advancing knowledge through cutting-edge research</p>
+                    <a href="#" class="btn btn-primary">Research Centers</a>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <div class="slider-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+                <button class="next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="quick-link-item">
+                <div class="icon"><i class="fas fa-graduation-cap"></i></div>
+                <h3>Admissions</h3>
+                <p>Fall 2023 applications now open</p>
+                <a href="#" class="link">Apply Now <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="quick-link-item">
+                <div class="icon"><i class="fas fa-calendar-alt"></i></div>
+                <h3>Academic Calendar</h3>
+                <p>Important dates and schedules</p>
+                <a href="#" class="link">View Calendar <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="quick-link-item">
+                <div class="icon"><i class="fas fa-book-open"></i></div>
+                <h3>Programs</h3>
+                <p>Explore our diverse academic programs</p>
+                <a href="#" class="link">Discover Programs <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="quick-link-item">
+                <div class="icon"><i class="fas fa-users"></i></div>
+                <h3>Student Life</h3>
+                <p>Campus activities and organizations</p>
+                <a href="#" class="link">Learn More <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Preview -->
+    <section class="about-preview">
+        <div class="container">
+            <div class="about-content">
+                <h2 class="section-title">About KUST</h2>
+                <p>Kohat University of Science and Technology (KUST) was established in 2001 as a public sector university through an Ordinance issued by the Governor of Khyber Pakhtunkhwa, and subsequently, through an Act of the Provincial Assembly.</p>
+                <p>KUST is fully recognized by the Higher Education Commission (HEC) of Pakistan and offers undergraduate, graduate, and doctoral programs across various disciplines including Engineering, Computer Science, Management Sciences, Social Sciences, and Natural Sciences.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <h3>8,000+</h3>
+                        <p>Students</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>300+</h3>
+                        <p>Faculty Members</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>50+</h3>
+                        <p>Programs</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>20+</h3>
+                        <p>Research Centers</p>
+                    </div>
+                </div>
+                <a href="about.html" class="btn btn-secondary">Learn More About KUST</a>
+            </div>
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1486&q=80" alt="KUST Campus Building">
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Programs -->
+    <section class="featured-programs">
+        <div class="container">
+            <h2 class="section-title">Featured Programs</h2>
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-laptop-code"></i></div>
+                    <h3>BS Computer Science</h3>
+                    <p>A four-year program focusing on software development, algorithms, and modern computing technologies.</p>
+                    <a href="#" class="btn btn-outline">Program Details</a>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-cogs"></i></div>
+                    <h3>BS Electrical Engineering</h3>
+                    <p>Learn about power systems, electronics, and telecommunications in this HEC-approved engineering program.</p>
+                    <a href="#" class="btn btn-outline">Program Details</a>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>BBA (Hons)</h3>
+                    <p>Develop business acumen and management skills in our premier business administration program.</p>
+                    <a href="#" class="btn btn-outline">Program Details</a>
+                </div>
+                <div class="program-card">
+                    <div class="program-icon"><i class="fas fa-flask"></i></div>
+                    <h3>BS Biotechnology</h3>
+                    <p>Explore the cutting-edge intersection of biology and technology in this innovative program.</p>
+                    <a href="#" class="btn btn-outline">Program Details</a>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="courses.html" class="btn btn-primary">View All Programs</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- News and Events -->
+    <section class="news-events">
+        <div class="container">
+            <h2 class="section-title">News & Events</h2>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Research Conference">
+                        <div class="date-badge">
+                            <span class="day">15</span>
+                            <span class="month">Aug</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>International Research Conference 2023</h3>
+                        <p>KUST to host researchers from around the globe for the annual International Conference on Emerging Technologies.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="MoU Signing">
+                        <div class="date-badge">
+                            <span class="day">10</span>
+                            <span class="month">Jul</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>KUST Signs MoU with International Universities</h3>
+                        <p>New partnership with universities from China, Germany, and Turkey to enhance academic collaboration and student exchange.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image">
+                        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Sports Tournament">
+                        <div class="date-badge">
+                            <span class="day">05</span>
+                            <span class="month">Sep</span>
+                        </div>
+                    </div>
+                    <div class="news-content">
+                        <h3>Inter-University Sports Tournament</h3>
+                        <p>KUST to host the annual inter-university sports championship featuring 20+ universities from across Pakistan.</p>
+                        <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="view-all">
+                <a href="#" class="btn btn-secondary">View All News & Events</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Students Say</h2>
+            <div class="testimonial-slider" id="testimonialSlider">
+                <div class="testimonial-slide active">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>KUST provided me with not just education but a transformative experience. The faculty's dedication and state-of-the-art facilities prepared me for a successful career in engineering.</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Ahmad Khan">
+                            <div class="author-info">
+                                <h4>Ahmad Khan</h4>
+                                <p>BS Electrical Engineering, Class of 2020</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>The research opportunities at KUST are exceptional. I was able to publish two papers during my master's program with the guidance of my professors, which opened doors for my doctoral studies abroad.</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Ayesha Malik">
+                            <div class="author-info">
+                                <h4>Ayesha Malik</h4>
+                                <p>MS Biotechnology, Class of 2021</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-slide">
+                    <div class="testimonial-content">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p>As an international student, I found KUST to be a welcoming and inclusive environment. The cultural diversity and academic excellence make it a perfect place for global education.</p>
+                        <div class="testimonial-author">
+                            <img src="https://randomuser.me/api/portraits/men/22.jpg" alt="Mohammed Al-Farsi">
+                            <div class="author-info">
+                                <h4>Mohammed Al-Farsi</h4>
+                                <p>BBA (Hons), Class of 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-controls">
+                    <button class="prev-btn" id="testimonialPrevBtn"><i class="fas fa-chevron-left"></i></button>
+                    <div class="testimonial-dots">
+                        <span class="dot active" data-index="0"></span>
+                        <span class="dot" data-index="1"></span>
+                        <span class="dot" data-index="2"></span>
+                    </div>
+                    <button class="next-btn" id="testimonialNextBtn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accreditation -->
+    <section class="accreditation">
+        <div class="container">
+            <h2 class="section-title">Accreditations & Affiliations</h2>
+            <div class="accreditation-logos">
+                <div class="logo-item">
+                    <img src="https://hec.gov.pk/english/HECAnnouncements/PublishingImages/HEC-Logo.png" alt="HEC Pakistan">
+                    <p>Higher Education Commission of Pakistan</p>
+                </div>
+                <div class="logo-item">
+                    <img src="https://www.pec.org.pk/images/logo.png" alt="PEC">
+                    <p>Pakistan Engineering Council</p>
+                </div>
+                <div class="logo-item">
+                    <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d3/NBEAC_logo.png/220px-NBEAC_logo.png" alt="NBEAC">
+                    <p>National Business Education Accreditation Council</p>
+                </div>
+                <div class="logo-item">
+                    <img src="https://www.iso.org/files/live/sites/isoorg/files/about%20ISO/iso_name_logo/en/iso_logo_colour.svg" alt="ISO">
+                    <p>ISO 9001:2015 Certified</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Begin Your Journey at KUST</h2>
+                <p>Applications for Fall 2023 are now open. Join our community of scholars and innovators.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary">Apply Now</a>
+                    <a href="#" class="btn btn-secondary">Request Information</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <img src="https://kust.edu.pk/kust/images/kustlogo.png" alt="KUST Logo">
+                        <h3>Kohat University of Science and Technology</h3>
+                    </div>
+                    <p>A premier institution of higher learning committed to excellence in education, research, and innovation.</p>
+                    <div class="footer-social">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Admissions</a></li>
+                        <li><a href="#">Academic Calendar</a></li>
+                        <li><a href="#">Scholarships</a></li>
+                        <li><a href="#">Library</a></li>
+                        <li><a href="#">Research</a></li>
+                        <li><a href="#">Career Opportunities</a></li>
+                        <li><a href="#">Alumni</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Programs</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Undergraduate Programs</a></li>
+                        <li><a href="#">Graduate Programs</a></li>
+                        <li><a href="#">Doctoral Programs</a></li>
+                        <li><a href="#">Distance Learning</a></li>
+                        <li><a href="#">Certificate Courses</a></li>
+                        <li><a href="#">International Programs</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <address>
+                        <p><i class="fas fa-map-marker-alt"></i> Kohat University of Science and Technology, Bannu Road, Kohat 26000, Khyber Pakhtunkhwa, Pakistan</p>
+                        <p><i class="fas fa-phone"></i> +92-922-52914</p>
+                        <p><i class="fas fa-envelope"></i> info@kust.edu.pk</p>
+                    </address>
+                    <div class="footer-newsletter">
+                        <h4>Subscribe to Newsletter</h4>
+                        <form>
+                            <input type="email" placeholder="Your Email Address">
+                            <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 Kohat University of Science and Technology. All Rights Reserved.</p>
+                <ul class="footer-bottom-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Use</a></li>
+                    <li><a href="#">Sitemap</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top" id="backToTop"><i class="fas fa-arrow-up"></i></a>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+</body>
+</html>
